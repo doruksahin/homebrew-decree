@@ -8,8 +8,8 @@
 # `resource` blocks is impractical, so this is a deliberate custom-tap formula
 # (plain pip, no pinned resources) and is not intended for homebrew-core.
 #
-# url/sha256 below are placeholders until the first `vX.Y.Z` release; decree's
-# release workflow (the `homebrew` job) rewrites both lines on every release.
+# url/sha256 below are managed by decree's release workflow (the `homebrew`
+# job), which rewrites both lines on every `vX.Y.Z` release.
 class Decree < Formula
   include Language::Python::Virtualenv
 
