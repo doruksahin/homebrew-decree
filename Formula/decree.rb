@@ -15,8 +15,8 @@ class Decree < Formula
 
   desc "Software decision lifecycle toolkit for PRDs, ADRs, and SPECs"
   homepage "https://github.com/doruksahin/decree"
-  url "https://github.com/doruksahin/decree/releases/download/v2.0.0/decree-2.0.0.tar.gz"
-  sha256 "7c430aae142a22bfd0c0eba6680f1273c43eb4a0fe474b9f272f191d10d0f7a6"
+  url "https://github.com/doruksahin/decree/releases/download/v3.0.0/decree-3.0.0.tar.gz"
+  sha256 "f5f0df1f92303eb3c2f2219eaf368dfafe39892ebc336fbce6b3de3574a6d11f"
   license "MIT"
 
   depends_on "python@3.13"
