@@ -1,7 +1,8 @@
 # Homebrew Decree
 
 - Status: active companion repository
-- Kind: standalone distribution repository
+- Kind: distribution repository in the Decree Suite multi-repository capsule
+- Parent capsule: `..`
 - Source of truth: this repository
 - Formulae: `Formula/`
 - Owning product: `../decree/`
